@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DNS Self-Service Portal</title>
+</head>
+<body>
+
+<h2>DNS Request Form</h2>
+
+<form method="POST" action="/submit">
+
+    <label>Hostname:</label><br>
+    <input type="text" name="hostname"><br><br>
+
+    <label>IP Address:</label><br>
+    <input type="text" name="ip"><br><br>
+
+    <label>Request Type:</label><br>
+    <select name="request_type">
+        <option value="add">Add</option>
+        <option value="delete">Delete</option>
+    </select><br><br>
+
+    <button type="submit">Submit Request</button>
+
+</form>
+
+</body>
+</html>
